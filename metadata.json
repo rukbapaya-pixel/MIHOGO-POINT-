@@ -1,0 +1,6 @@
+{
+  "name": "Mihogo Point",
+  "description": "Android mobile food ordering, delivery tracking, staff workspace, and daily financial management app for Mihogo Point fried cassava business.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
